@@ -1,0 +1,25 @@
+<!--===== Terminal-e ei command-ti run korun ====== -->
+   <h2> npm install react-router-dom </h2> 
+
+ <!-- ====  main.jsx file-er jonno ===== -->
+  import { BrowserRouter } from 'react-router-dom'
+
+<StrictMode>
+  <BrowserRouter>
+    <App />
+  </BrowserRouter>
+</StrictMode>
+
+<!-- =====App.jsx file-er jonno===== -->
+import RootLayout from './components/layouts/RootLayout'
+import { Routes, Route } from 'react-router-dom'
+
+<Routes>
+  <Route path="/" element={<RootLayout />}>
+    <Route index element={<Home />} />
+    <Route path="about" element={<About />} />
+    <Route path="*" element={<Error />} />
+  </Route>
+</Routes>
+
+
